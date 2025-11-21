@@ -1,0 +1,155 @@
+{
+    "Trupti": {
+        "name": "Trupti",
+        "type": "common",
+        "creation_date": "2025-10-01",
+        "action_history": [
+            {
+                "type": "VERIFIED_PROFILE",
+                "date": "2025-10-01",
+                "actor": true,
+                "delay_days": 0,
+                "view_seconds": 0
+            },
+            {
+                "type": "LOGIN",
+                "date": "2025-10-01",
+                "actor": true,
+                "delay_days": 0,
+                "view_seconds": 0
+            },
+            {
+                "type": "AD_VISITED",
+                "date": "2025-10-01",
+                "actor": true,
+                "delay_days": 0,
+                "view_seconds": 45
+            },
+            {
+                "type": "AD_LIKED",
+                "date": "2025-10-01",
+                "actor": true,
+                "delay_days": 0,
+                "view_seconds": 0
+            },
+            {
+                "type": "INACTIVITY",
+                "date": "2025-10-08",
+                "actor": true,
+                "delay_days": 0,
+                "view_seconds": 0
+            },
+            {
+                "type": "LOGIN",
+                "date": "2025-10-08",
+                "actor": true,
+                "delay_days": 0,
+                "view_seconds": 0
+            },
+            {
+                "type": "AD_REPORTED",
+                "date": "2025-10-08",
+                "actor": true,
+                "delay_days": 0,
+                "view_seconds": 0
+            },
+            {
+                "type": "LOGIN",
+                "date": "2025-10-02",
+                "actor": true,
+                "delay_days": 0,
+                "view_seconds": 0
+            },
+            {
+                "type": "LOGIN",
+                "date": "2025-10-03",
+                "actor": true,
+                "delay_days": 0,
+                "view_seconds": 0
+            },
+            {
+                "type": "LOGIN",
+                "date": "2025-10-04",
+                "actor": true,
+                "delay_days": 0,
+                "view_seconds": 0
+            },
+            {
+                "type": "LOGIN",
+                "date": "2025-10-05",
+                "actor": true,
+                "delay_days": 0,
+                "view_seconds": 0
+            },
+            {
+                "type": "INACTIVITY",
+                "date": "2025-10-09",
+                "actor": true,
+                "delay_days": 0,
+                "view_seconds": 0
+            }
+        ],
+        "login_history": [
+            "2025-10-01",
+            "2025-10-08",
+            "2025-10-02",
+            "2025-10-03",
+            "2025-10-04",
+            "2025-10-05"
+        ],
+        "score": 64.95688038750907,
+        "last_score_update": "2025-10-09"
+    },
+    "Sai": {
+        "name": "Sai",
+        "type": "advertiser",
+        "creation_date": "2025-10-01",
+        "action_history": [
+            {
+                "type": "VERIFIED_PROFILE",
+                "date": "2025-10-01",
+                "actor": true,
+                "delay_days": 0,
+                "view_seconds": 0
+            },
+            {
+                "type": "AD_VISITED",
+                "date": "2025-10-01",
+                "actor": false,
+                "delay_days": 0,
+                "view_seconds": 0
+            },
+            {
+                "type": "AD_LIKED",
+                "date": "2025-10-01",
+                "actor": false,
+                "delay_days": 0,
+                "view_seconds": 0
+            },
+            {
+                "type": "INACTIVITY",
+                "date": "2025-10-08",
+                "actor": true,
+                "delay_days": 0,
+                "view_seconds": 0
+            },
+            {
+                "type": "AD_REPORTED",
+                "date": "2025-10-08",
+                "actor": false,
+                "delay_days": 0,
+                "view_seconds": 0
+            },
+            {
+                "type": "INACTIVITY",
+                "date": "2025-10-09",
+                "actor": true,
+                "delay_days": 0,
+                "view_seconds": 0
+            }
+        ],
+        "login_history": [],
+        "score": 58.190931196975484,
+        "last_score_update": "2025-10-09"
+    }
+}
